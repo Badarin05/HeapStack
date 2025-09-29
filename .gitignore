@@ -1,0 +1,19 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.log
+.env
+.env.*
+.vercel/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Coverage / build
+coverage/
+dist/
